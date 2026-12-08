@@ -18,10 +18,10 @@ jobs:
         with:
           python-version: ${{ matrix.python-version }}
           cache: pip
-      - name: Install Tesseract OCR
+      - name: Install Tesseract OCR and CJK font
         run: |
           sudo apt-get update
-          sudo apt-get install -y tesseract-ocr tesseract-ocr-chi-sim
+          sudo apt-get install -y tesseract-ocr tesseract-ocr-chi-sim fonts-wqy-zenhei
       - name: Install package and test dependencies
         run: pip install -e ".[demo]"
       - name: Run unit tests
