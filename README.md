@@ -1,6 +1,6 @@
 # PDF 工具箱 · pdf-toolkit
 
-中文 | [English](README_en.md)
+[![CI](https://github.com/dgh19981102-max/pdf-toolkit/actions/workflows/ci.yml/badge.svg)](https://github.com/dgh19981102-max/pdf-toolkit/actions/workflows/ci.yml) · 中文 | [English](README_en.md)
 
 一个本地运行的 PDF 处理工具，包含两项功能，共用同一套 PDF 读取和 OCR 引擎：
 
